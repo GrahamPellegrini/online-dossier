@@ -57,6 +57,12 @@
           "preview": "previews/thesis.png"
         },
         {
+          "title": "thesis corrections (draft)",
+          "kind": "PDF, provisional changes: green added, red removed",
+          "href": "documents/thesis_corrections_diff.pdf",
+          "preview": "previews/thesis_corrections_diff.png"
+        },
+        {
           "title": "review",
           "kind": "PDF, condensed review paper",
           "href": "documents/review.pdf",
