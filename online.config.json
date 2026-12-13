@@ -50,17 +50,29 @@
           "preview": "previews/proposal.png"
         },
         {
-          "title": "thesis",
+          "title": "thesis_old",
           "kind": "PDF, submitted version",
-          "href": "documents/thesis.pdf",
-          "source": "../Masters/Thesis/main.pdf",
-          "preview": "previews/thesis.png"
+          "href": "documents/thesis_old.pdf",
+          "preview": "previews/thesis_old.png"
         },
         {
-          "title": "thesis corrections (draft)",
-          "kind": "PDF, provisional changes: green added, red removed",
-          "href": "documents/thesis_corrections_diff.pdf",
-          "preview": "previews/thesis_corrections_diff.png"
+          "title": "thesis",
+          "kind": "PDF, corrected version (provisional)",
+          "href": "documents/thesis.pdf",
+          "preview": "previews/thesis.png",
+          "source": "../Masters/Thesis/main.pdf"
+        },
+        {
+          "title": "thesis_diff",
+          "kind": "PDF, changes: green added, red removed",
+          "href": "documents/thesis_diff.pdf",
+          "preview": "previews/thesis_diff.png"
+        },
+        {
+          "title": "thesis_diff_green",
+          "kind": "PDF, changes: additions only, in green",
+          "href": "documents/thesis_diff_green.pdf",
+          "preview": "previews/thesis_diff_green.png"
         },
         {
           "title": "review",
